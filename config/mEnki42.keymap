@@ -90,14 +90,6 @@ ZMK_BEHAVIOR(hmr, hold_tap,
     ignore-modifiers;
 };
 
-&socd {
-    first-input-priority;
-};
-
-&socd2 {
-    neutral;
-};
-
 / {
     behaviors {
         socd2: socd2 {
