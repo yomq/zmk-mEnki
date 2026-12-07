@@ -4,8 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: urob
       url-base: https://github.com/urob
-    - name: brokenax3
-      url-base: https://github.com/brokenax3
+    - name: nguyendown
+      url-base: https://github.com/nguyendown
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -15,7 +15,7 @@ manifest:
       remote: urob
       revision: v0.2
     - name: zmk-behavior-socd
-      remote: brokenax3
+      remote: nguyendown
       revision: main
   self:
     path: config
