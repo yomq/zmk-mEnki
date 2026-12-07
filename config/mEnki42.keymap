@@ -95,8 +95,8 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         socd_ad: socd_ad {
             compatible = "zmk,behavior-socd";
             #binding-cells = <1>;
-            key0 = <K>;
-            key1 = <L>;
+            key0 = <Y>;
+            key1 = <H>;
             resolution = <SOCD_LAST>;
         };
 
@@ -115,8 +115,8 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         default_layer {
 
             bindings = <
-&kp B    &kp TAB           &kp Q        &socd_ws 0    &kp E        &kp R    &kp Y      &kp U               &kp I                 &kp O             &kp P                        &kp BSLH
-&kp ESC  &kp LEFT_SHIFT    &socd_ad 0   &socd_ws 1    &socd_ad 1   &kp F    &kp H      &hmr RIGHT_SHIFT J  &hmr RIGHT_CONTROL K  &hmr RIGHT_GUI L  &hmr RIGHT_ALT SINGLE_QUOTE  &kp MINUS
+&kp B    &kp TAB           &kp Q        &socd_ws 0    &kp E        &kp R    &kp A      &kp U               &kp I                 &kp O             &kp P                        &kp BSLH
+&kp ESC  &kp LEFT_SHIFT    &socd_ad 0   &socd_ws 1    &socd_ad 1   &kp F    &kp D      &hmr RIGHT_SHIFT J  &hmr RIGHT_CONTROL K  &hmr RIGHT_GUI L  &hmr RIGHT_ALT SINGLE_QUOTE  &kp MINUS
 &kp G    &kp LEFT_CONTROL  &kp Z        &kp X         &kp C        &kp V    &kp N      &kp M               &com_scln             &dot_cln          &kp FSLH                     &kp EQUAL
                                         &kp LEFT_ALT  &kp SPACE    &mo 4    &kp SPACE  &mtl 2 2            &kp RET
             >;
