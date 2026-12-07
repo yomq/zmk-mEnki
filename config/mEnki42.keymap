@@ -13,6 +13,7 @@
 #define LWR 1
 #define RSE 2
 #define ADJ 3
+#define GAM 4
 #define KEYS_L LT0 LT1 LT2 LT3 LT4 LT5 LM0 LM1 LM2 LM3 LM4 LM5 LB0 LB1 LB2 LB3 LB4 LB5
 #define KEYS_R RT0 RT1 RT2 RT3 RT4 RT5 RM0 RM1 RM2 RM3 RM4 RM5 RB0 RB1 RB2 RB3 RB4 RB5
 #define THUMBS LH2 LH1 LH0 RH0 RH1 RH2
@@ -95,10 +96,10 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         default_layer {
 
             bindings = <
-&kp TAB  &kp Q            &kp W            &kp E                &kp R              &kp T       &kp Y      &kp U               &kp I                 &kp O             &kp P                        &kp BSLH
-&kp ESC  &hml LEFT_ALT A  &kp S            &hml LEFT_CONTROL D  &kp F              &kp G       &kp H      &hmr RIGHT_SHIFT J  &hmr RIGHT_CONTROL K  &hmr RIGHT_GUI L  &hmr RIGHT_ALT SINGLE_QUOTE  &kp MINUS
-&trans   &kp Z            &kp X            &kp C                &kp V              &kp B       &kp N      &kp M               &com_scln             &dot_cln          &kp FSLH                     &kp EQUAL
-                                           &ss_cw               &mtl 1 1           &kp BSPC    &kp SPACE  &mtl 2 2            &kp RET
+&kp TAB  &kp G           &kp Q            &kp W                &kp E              &kp R            &kp Y      &kp U               &kp I                 &kp O             &kp P                        &kp BSLH
+&kp ESC  &kp LEFT_SHIFT  &kp A            &kp S                &kp D              &kp F            &kp H      &hmr RIGHT_SHIFT J  &hmr RIGHT_CONTROL K  &hmr RIGHT_GUI L  &hmr RIGHT_ALT SINGLE_QUOTE  &kp MINUS
+&trans   &kp LEFT_CTRL   &kp Z            &kp X                &kp C              &kp V            &kp N      &kp M               &com_scln             &dot_cln          &kp FSLH                     &kp EQUAL
+                                          &LEFT_ALT            &mo GAM            &kp SPACE        &kp SPACE  &mtl 2 2            &kp RET
             >;
         };
 
@@ -129,6 +130,16 @@ ZMK_BEHAVIOR(hmr, hold_tap,
 &trans  &kp LALT  &kp LGUI  &kp LCTRL  &kp LSHIFT  &trans    &kp HOME  &kp PG_DN  &kp PG_UP  &kp END  &kp RALT       &trans
 &trans  &trans    &trans    &trans     &trans      &blr      &trans    &trans     &trans     &trans   &trans         &trans
                             &trans     &trans      &trans    &trans    &trans     &trans
+            >;
+        };
+
+        gaming_layer {
+
+            bindings = <
+&kp GRAVE       &kp NUMBER_1     &kp NUMBER_2    &kp NUMBER_3      &kp NUMBER_4          &kp NUMBER_5    &kp NUMBER_6  &kp NUMBER_7           &kp NUMBER_8       &kp NUMBER_9     &kp NUMBER_0      &trans
+&kp UNDERSCORE  &kp F1           &kp F2          &kp F3            &kp F4                &kp F5          &kp EQUAL     &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp PLUS
+&kp TILDE       &kp EXCLAMATION  &kp AT_SIGN     &kp HASH          &kp DOLLAR            &kp PERCENT     &kp CARET     &kp AMPERSAND          &kp STAR           &trans           &trans            &trans
+                                                 &trans            &trans                &kp DEL         &trans        &trans                 &trans
             >;
         };
     };
