@@ -95,8 +95,8 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         socd_ad: socd_ad {
             compatible = "zmk,behavior-socd";
             #binding-cells = <1>;
-            key0 = <Y>;
-            key1 = <H>;
+            key0 = <N>;
+            key1 = <M>;
             resolution = <SOCD_LAST>;
         };
 
