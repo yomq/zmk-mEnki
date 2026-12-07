@@ -96,6 +96,7 @@ ZMK_BEHAVIOR(hmr, hold_tap,
             compatible = "zmk,behavior-socd";
             #binding-cells = <1>;
             bindings = <&kp>;
+            neutral;
         };
     };
 
