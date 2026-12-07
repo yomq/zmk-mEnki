@@ -136,10 +136,10 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         gaming_layer {
 
             bindings = <
-&kp GRAVE       &kp NUMBER_5     &kp NUMBER_1    &kp NUMBER_2      &kp NUMBER_3          &kp NUMBER_4    &kp NUMBER_6  &kp NUMBER_7           &kp NUMBER_8       &kp NUMBER_9     &kp NUMBER_0      &trans
-&kp UNDERSCORE  &kp F5           &kp F1          &kp F2            &kp F3                &kp F4          &kp EQUAL     &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp PLUS
-&kp TILDE       &kp EXCLAMATION  &kp AT_SIGN     &kp HASH          &kp DOLLAR            &kp PERCENT     &kp CARET     &kp AMPERSAND          &kp STAR           &trans           &trans            &trans
-                                                 &trans            &trans                &kp DEL         &trans        &trans                 &trans
+&trans  &kp NUMBER_5  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4    &kp NUMBER_6  &kp NUMBER_7           &kp NUMBER_8       &kp NUMBER_9     &kp NUMBER_0      &trans
+&trans  &trans        &trans        &trans        &trans        &trans          &kp EQUAL     &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp PLUS
+&trans  &kp F5        &kp F1        &kp F2        &kp F3        &kp F4          &kp CARET     &trans                 &trans             &trans           &trans            &trans
+                                    &trans        &trans        &trans          &trans        &trans                 &trans
             >;
         };
     };
