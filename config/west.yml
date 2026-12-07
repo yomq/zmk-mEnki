@@ -16,6 +16,6 @@ manifest:
       revision: v0.2
     - name: zmk-behavior-socd
       remote: brokenax3
-      revision: v0.2
+      revision: main
   self:
     path: config
