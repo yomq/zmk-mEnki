@@ -96,20 +96,20 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         default_layer {
 
             bindings = <
-&kp B    &kp TAB           &kp Q            &kp W                &kp E              &kp R    &kp Y      &kp U               &kp I                 &kp O             &kp P                        &kp BSLH
-&kp ESC  &kp LEFT_SHIFT    &kp A            &kp S                &kp D              &kp F    &kp H      &hmr RIGHT_SHIFT J  &hmr RIGHT_CONTROL K  &hmr RIGHT_GUI L  &hmr RIGHT_ALT SINGLE_QUOTE  &kp MINUS
-&kp G    &kp LEFT_CONTROL  &kp Z            &kp X                &kp C              &kp V    &kp N      &kp M               &com_scln             &dot_cln          &kp FSLH                     &kp EQUAL
-                                            &kp LEFT_ALT         &kp SPACE          &mo 4    &kp SPACE  &mtl 2 2            &kp RET
+&kp B    &kp TAB           &kp Q  &kp W         &kp E      &kp R    &kp Y      &kp U               &kp I                 &kp O             &kp P                        &kp BSLH
+&kp ESC  &kp LEFT_SHIFT    &kp A  &kp S         &kp D      &kp F    &kp H      &hmr RIGHT_SHIFT J  &hmr RIGHT_CONTROL K  &hmr RIGHT_GUI L  &hmr RIGHT_ALT SINGLE_QUOTE  &kp MINUS
+&kp G    &kp LEFT_CONTROL  &kp Z  &kp X         &kp C      &kp V    &kp N      &kp M               &com_scln             &dot_cln          &kp FSLH                     &kp EQUAL
+                                  &kp LEFT_ALT  &kp SPACE  &mo 4    &kp SPACE  &mtl 2 2            &kp RET
             >;
         };
 
         lower_layer {
 
             bindings = <
-&trans  &kp F1   &kp F2   &kp F3  &kp F4  &kp F5     &kp F6    &kp F7          &kp F8        &kp F9           &kp F10  &kp F11
-&trans  &trans   &trans   &trans  &trans  &trans     &kp LEFT  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &trans   &kp F12
-&trans  &trans   &trans   &trans  &trans  &trans     &trans    &trans          &trans        &trans           &trans   &trans
-                          &trans  &trans  &trans     &kp TAB   &trans          &trans
+&trans  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5     &kp F6    &kp F7          &kp F8        &kp F9           &kp F10  &kp F11
+&trans  &trans  &trans  &trans  &trans  &trans     &kp LEFT  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &trans   &kp F12
+&trans  &trans  &trans  &trans  &trans  &trans     &trans    &trans          &trans        &trans           &trans   &trans
+                        &trans  &trans  &trans     &kp TAB   &trans          &trans
             >;
         };
 
@@ -136,10 +136,10 @@ ZMK_BEHAVIOR(hmr, hold_tap,
         gaming_layer {
 
             bindings = <
-&trans  &trans        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4    &kp NUMBER_6  &kp NUMBER_7           &kp NUMBER_8       &kp NUMBER_9     &kp NUMBER_0      &trans
-&trans  &trans        &trans        &trans        &trans        &trans          &kp EQUAL     &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp PLUS
-&trans  &kp F1        &kp F2        &kp F3        &kp F4        &kp F5          &kp CARET     &trans                 &trans             &trans           &trans            &trans
-                                    &trans        &trans        &trans          &trans        &trans                 &trans
+&trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4    &kp NUMBER_6  &kp NUMBER_7           &kp NUMBER_8       &kp NUMBER_9     &kp NUMBER_0      &trans
+&trans  &kp F1  &kp F2        &kp F3        &kp F4        &kp F5          &kp EQUAL     &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp GREATER_THAN  &kp PLUS
+&trans  &trans  &trans        &trans        &trans        &trans          &kp CARET     &trans                 &trans             &trans           &trans            &trans
+                              &trans        &trans        &trans          &trans        &trans                 &trans
             >;
         };
     };
